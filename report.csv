@@ -1,0 +1,2 @@
+ip,failed_attempts,successful_logins_after_failures,severity,targeted_users
+203.0.113.45,5,1,CRITICAL,guest; root
